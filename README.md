@@ -19,7 +19,7 @@ I believe in continuous learning, improving through experience, and building a s
 Exploring new technologies, gaining practical experience, and developing skills for my professional growth.
 
 ## Connect With Me
-- **LinkedIn:** (https://www.linkedin.com/in/gowra-ahalya-rani-bb49b53b0/)
+- **LinkedIn:** [My LinkedIn Profile](https://www.linkedin.com/in/gowra-ahalya-rani-bb49b53b0/)
 
 ---
 
